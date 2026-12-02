@@ -1,0 +1,10 @@
+services:
+  - type: web
+    name: mental-health-signal-api
+    runtime: docker
+    dockerfilePath: ./Dockerfile
+    plan: free
+    healthCheckPath: /health
+    envVars:
+      - key: ALLOWED_ORIGINS
+        value: "*"
